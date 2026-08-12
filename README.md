@@ -1,12 +1,12 @@
 # Revera Ceylon Journeys
 
-A production-ready Next.js migration of the official [Revera Ceylon Journeys](https://reveraceylon.com/) website. The project presents premium Sri Lankan travel experiences across five statically generated, multilingual pages.
+A production-ready website built for [Revera Ceylon Journeys](https://reveraceylon.com/), a premium Sri Lankan travel company. The platform presents curated travel experiences across five fast, statically generated multilingual pages.
 
 ![Revera Ceylon Journeys](public/images/sigiriya_hero.png)
 
 ## Highlights
 
-- Migrated from static HTML, CSS and JavaScript to Next.js App Router and TypeScript
+- Built with Next.js App Router, React and TypeScript
 - Five SEO-ready routes with canonical metadata, sitemap and robots configuration
 - English, Japanese and German content switching with persistent language preference
 - Responsive navigation, reveal animations, travel enquiry flow and WhatsApp contact
@@ -27,16 +27,16 @@ A production-ready Next.js migration of the official [Revera Ceylon Journeys](ht
 src/
 ├── app/          # Routes, metadata, sitemap and global styles
 ├── components/   # Shared navigation, footer and client enhancements
-├── content/      # Trusted page content migrated from the original site
+├── content/      # Source-controlled page content
 ├── data/         # Typed multilingual copy
 └── lib/          # Page registry and server-side content loading
 public/
 ├── images/       # Destination and tour photography
 └── media/        # Hero video
-scripts/          # Repeatable legacy-content migration utility
+scripts/          # Content preparation utilities
 ```
 
-The original authored page fragments are stored under `src/content` and rendered only from source-controlled files. User input is never inserted into this HTML. Shared site chrome and behavior have been moved into reusable React components.
+Page content is stored under `src/content` and rendered only from source-controlled files. User input is never inserted into this HTML. Shared navigation, footer and interactive behavior are implemented as reusable React components.
 
 ## Local development
 
