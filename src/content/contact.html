@@ -1,0 +1,192 @@
+<style>
+        .contact-map {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+        }
+        
+        .contact-map-section {
+            background: var(--accent);
+            padding: 0 5% 100px;
+        }
+        
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+        
+        .success-message.show {
+            display: block;
+            animation: fadeInUp 0.5s ease;
+        }
+        
+        .success-message .check {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+        }
+        
+        .success-message h3 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        .success-message p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+    </style>
+<!-- Page Hero -->
+    <div class="page-hero">
+        <img src="/images/galle_fort.png" alt="Contact Revera">
+        <div class="video-overlay"></div>
+        <div class="page-hero-content">
+            <span class="section-label" style="color: var(--secondary);" data-i18n="contactHeroLabel">Get in Touch</span>
+            <h1 data-i18n="contactHeroTitle">Start Your <span class="highlight">Journey</span></h1>
+            <p data-i18n="contactHeroSubtitle">We'd love to hear from you and help plan your perfect Sri Lankan adventure</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section" style="padding: 120px 5%;">
+        <div class="contact-container">
+            <div class="contact-info reveal-left">
+                <span class="section-label" style="text-align:left;" data-i18n="contactLabel">Contact Us</span>
+                <h2 data-i18n="contactTitle">Let's Plan Your <span class="highlight" style="color:var(--secondary); font-style:italic;">Adventure</span></h2>
+                <p data-i18n="contactDesc">Whether you're looking for a curated luxury tour, a custom itinerary, or simply have questions about traveling to Sri Lanka, we're here to help. Reach out today and let's start planning your dream journey.</p>
+                
+                <ul class="contact-details">
+                    <li>
+                        <div class="icon">📍</div>
+                        <div class="detail-text">
+                            <h4 data-i18n="contactOffice">Head Office</h4>
+                            <p data-i18n="contactAddress">42 Lotus Road, Colombo 01, Sri Lanka</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon">📧</div>
+                        <div class="detail-text">
+                            <h4 data-i18n="contactEmailLabel">Email</h4>
+                            <p>contact@reveraceylon.com</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon">📞</div>
+                        <div class="detail-text">
+                            <h4 data-i18n="contactPhoneLabel">Phone</h4>
+                            <p>+94 11-234-5678</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon">💬</div>
+                        <div class="detail-text">
+                            <h4>WhatsApp</h4>
+                            <p>+94 77-234-5678</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon">🕐</div>
+                        <div class="detail-text">
+                            <h4 data-i18n="contactHours">Office Hours</h4>
+                            <p data-i18n="contactHoursText">Mon–Sat: 9:00 AM – 6:00 PM (IST)</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="contact-form reveal-right" id="contactForm">
+                <h3 data-i18n="formTitle">Book Your Trip</h3>
+                <p data-i18n="formSubtitle">Fill out the form below and we'll get back to you within 24 hours.</p>
+                
+                <form id="inquiryForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName" data-i18n="formFirstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" required placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName" data-i18n="formLastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email" data-i18n="formEmail">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-i18n="formPhone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="tourSelect" data-i18n="formTour">Interested Tour</label>
+                        <select id="tourSelect" name="tour">
+                            <option value="" data-i18n="formSelectTour">Select a tour...</option>
+                            <option value="cultural">Cultural Heritage Explorer (7 Days)</option>
+                            <option value="coastal">Coastal Bliss & Beyond (10 Days)</option>
+                            <option value="grand">Grand Ceylon Discovery (14 Days)</option>
+                            <option value="wildlife">Wildlife Safari Adventure (5 Days)</option>
+                            <option value="hill">Hill Country Romance (6 Days)</option>
+                            <option value="southern">Southern Serenity (8 Days)</option>
+                            <option value="custom" data-i18n="formCustom">Custom / Bespoke Tour</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="travelers" data-i18n="formTravelers">Number of Travelers</label>
+                            <input type="number" id="travelers" name="travelers" min="1" max="20" placeholder="2">
+                        </div>
+                        <div class="form-group">
+                            <label for="travelDate" data-i18n="formDate">Preferred Travel Date</label>
+                            <input type="date" id="travelDate" name="travelDate">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="formMessage">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your dream trip to Sri Lanka..."></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" style="width:100%; text-align:center;" data-i18n="formSubmit">Send Inquiry <span class="arrow">→</span></button>
+                </form>
+
+                <div class="success-message" id="successMessage">
+                    <div class="check">✓</div>
+                    <h3 data-i18n="formSuccess">Thank You!</h3>
+                    <p data-i18n="formSuccessDesc">Your inquiry has been received. Our travel experts will get back to you within 24 hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <div class="contact-map-section">
+        <iframe 
+            class="contact-map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.45932535704!2d79.7009!3d6.9271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2slk!4v1600000000000!5m2!1sen!2slk"
+            allowfullscreen="" 
+            loading="lazy"
+            title="Revera Ceylon Journeys - Colombo Office Location">
+        </iframe>
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="cta-banner">
+        <img src="/images/sigiriya_hero.png" alt="Sigiriya" class="cta-bg">
+        <div class="cta-overlay"></div>
+        <div class="cta-content">
+            <h2 data-i18n="contactCTA">Prefer to Chat <span class="highlight">Directly?</span></h2>
+            <p data-i18n="contactCTADesc">Message us on WhatsApp for instant responses from our travel team.</p>
+            <a href="https://wa.me/94112345678" class="cta-button" target="_blank">Chat on WhatsApp <span class="arrow">→</span></a>
+        </div>
+    </div>

@@ -1,0 +1,368 @@
+<style>
+        .about-story {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            max-width: 1280px;
+            margin: 0 auto;
+            align-items: center;
+        }
+        
+        .about-story.reverse {
+            direction: rtl;
+        }
+        
+        .about-story.reverse > * {
+            direction: ltr;
+        }
+        
+        .about-story-image {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+            height: 500px;
+        }
+        
+        .about-story-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1s ease;
+        }
+        
+        .about-story-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .about-story-text h3 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 400;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .about-story-text h3 .highlight {
+            color: var(--secondary);
+            font-style: italic;
+        }
+        
+        .about-story-text p {
+            color: var(--text-medium);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 16px;
+            font-weight: 300;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .value-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            transition: var(--transition-medium);
+        }
+        
+        .value-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+        }
+        
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-warm));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+        }
+        
+        .value-card h4 {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        .value-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+        
+        .team-section {
+            background: var(--white);
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .team-card {
+            text-align: center;
+        }
+        
+        .team-card-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 24px;
+            border: 4px solid var(--accent);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .team-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        
+        .team-card:hover .team-card-image img {
+            transform: scale(1.1);
+        }
+        
+        .team-card h4 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+        
+        .team-card .role {
+            font-size: 0.85rem;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        
+        .team-card p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+        
+        .why-us-section {
+            background: var(--primary);
+            position: relative;
+        }
+        
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .why-us-item {
+            text-align: center;
+            padding: 30px;
+        }
+        
+        .why-us-item .icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 160, 80, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.5rem;
+        }
+        
+        .why-us-item h4 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--secondary);
+            margin-bottom: 12px;
+        }
+        
+        .why-us-item p {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+        
+        @media (max-width: 900px) {
+            .about-story,
+            .about-story.reverse {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                direction: ltr;
+            }
+            
+            .about-story-image {
+                height: 350px;
+            }
+            
+            .about-story-text h3 {
+                font-size: 2rem;
+            }
+            
+            .team-grid {
+                grid-template-columns: 1fr;
+                max-width: 300px;
+            }
+        }
+    </style>
+<!-- Page Hero -->
+    <div class="page-hero">
+        <img src="/images/tea_plantation.png" alt="About Revera">
+        <div class="video-overlay"></div>
+        <div class="page-hero-content">
+            <span class="section-label" style="color: var(--secondary);" data-i18n="aboutHeroLabel">Our Story</span>
+            <h1 data-i18n="aboutHeroTitle">About <span class="highlight">Revera</span></h1>
+            <p data-i18n="aboutHeroSubtitle">Passionate about sharing the beauty of Sri Lanka with the world</p>
+        </div>
+    </div>
+
+    <!-- Our Story -->
+    <section style="background: var(--white); padding: 120px 5%;">
+        <div class="about-story reveal">
+            <div class="about-story-text">
+                <span class="section-label" style="text-align: left;" data-i18n="storyLabel">Our Journey</span>
+                <h3 data-i18n="storyTitle">A Passion Born From <span class="highlight">Paradise</span></h3>
+                <p data-i18n="storyText1">Founded in 2014, Revera Ceylon Journeys was born from a deep love for Sri Lanka's extraordinary beauty and a desire to share it with the world in the most authentic and luxurious way possible.</p>
+                <p data-i18n="storyText2">What started as a small family-run operation guiding tourists through the Cultural Triangle has grown into one of Sri Lanka's most trusted luxury travel companies, serving discerning travelers from Japan, Germany, the UK, and beyond.</p>
+                <p data-i18n="storyText3">Today, our team of experienced guides, travel planners, and hospitality experts crafts bespoke itineraries that go beyond the ordinary — revealing the hidden gems, secret viewpoints, and authentic cultural experiences that make Sri Lanka truly magical.</p>
+            </div>
+            <div class="about-story-image">
+                <img src="/images/kandy_temple.png" alt="Our Story">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item reveal">
+                <span class="stat-number" data-count="2500">0</span>
+                <span class="stat-label" data-i18n="statGuests">Happy Guests</span>
+            </div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-count="150">0</span>
+                <span class="stat-label" data-i18n="statTours">Curated Tours</span>
+            </div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-count="98">0</span>
+                <span class="stat-label" data-i18n="statSatisfaction">% Satisfaction</span>
+            </div>
+            <div class="stat-item reveal">
+                <span class="stat-number" data-count="12">0</span>
+                <span class="stat-label" data-i18n="statYears">Years Experience</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section style="background: var(--accent); padding: 120px 5%;">
+        <span class="section-label" data-i18n="valuesLabel">What Drives Us</span>
+        <h2 class="section-title" data-i18n="valuesTitle">Our <span class="highlight">Values</span></h2>
+        <p class="section-subtitle" data-i18n="valuesSubtitle">The principles that guide every journey we create.</p>
+        
+        <div class="values-grid">
+            <div class="value-card reveal">
+                <div class="value-icon">🌿</div>
+                <h4 data-i18n="val1Title">Sustainability</h4>
+                <p data-i18n="val1Desc">We are committed to eco-conscious tourism that protects Sri Lanka's natural beauty, supports local communities, and ensures future generations can enjoy these treasures.</p>
+            </div>
+            <div class="value-card reveal">
+                <div class="value-icon">💎</div>
+                <h4 data-i18n="val2Title">Authenticity</h4>
+                <p data-i18n="val2Desc">We go beyond tourist trails to reveal the real Sri Lanka — its people, traditions, flavors, and hidden corners. Every experience is genuine and deeply cultural.</p>
+            </div>
+            <div class="value-card reveal">
+                <div class="value-icon">✨</div>
+                <h4 data-i18n="val3Title">Excellence</h4>
+                <p data-i18n="val3Desc">From the first inquiry to the final farewell, we deliver nothing less than exceptional service. Every detail is meticulously planned to exceed expectations.</p>
+            </div>
+            <div class="value-card reveal">
+                <div class="value-icon">🤝</div>
+                <h4 data-i18n="val4Title">Personal Touch</h4>
+                <p data-i18n="val4Desc">No two travelers are alike, and neither are our journeys. Every itinerary is custom-crafted to match your interests, pace, and travel style.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us-section" style="padding: 120px 5%;">
+        <span class="section-label" data-i18n="whyLabel">Why Revera</span>
+        <h2 class="section-title" style="color: var(--white);" data-i18n="whyTitle">Why Choose <span class="highlight">Us</span></h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.5);" data-i18n="whySubtitle">What sets us apart from the rest.</p>
+        
+        <div class="why-us-grid">
+            <div class="why-us-item reveal">
+                <div class="icon">🗣️</div>
+                <h4 data-i18n="why1Title">Multilingual Guides</h4>
+                <p data-i18n="why1Desc">Our expert guides speak fluent Japanese, German, and English, ensuring seamless communication and deeper cultural connections.</p>
+            </div>
+            <div class="why-us-item reveal">
+                <div class="icon">🏨</div>
+                <h4 data-i18n="why2Title">Hand-Picked Hotels</h4>
+                <p data-i18n="why2Desc">We personally inspect every accommodation — from boutique heritage properties to luxury beach resorts — ensuring quality at every stop.</p>
+            </div>
+            <div class="why-us-item reveal">
+                <div class="icon">🚐</div>
+                <h4 data-i18n="why3Title">Premium Fleet</h4>
+                <p data-i18n="why3Desc">Travel in absolute comfort with our fleet of air-conditioned premium vehicles and experienced, courteous professional drivers.</p>
+            </div>
+            <div class="why-us-item reveal">
+                <div class="icon">📞</div>
+                <h4 data-i18n="why4Title">24/7 Support</h4>
+                <p data-i18n="why4Desc">Our dedicated support team is available around the clock during your trip, ensuring peace of mind and immediate assistance whenever needed.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Statement -->
+    <section style="background: var(--white); padding: 120px 5%;">
+        <div class="about-story reverse reveal">
+            <div class="about-story-text">
+                <span class="section-label" style="text-align: left;" data-i18n="missionLabel">Our Mission</span>
+                <h3 data-i18n="missionTitle">Creating Memories That <span class="highlight">Last Forever</span></h3>
+                <p data-i18n="missionText1">Our mission is to showcase the extraordinary beauty, rich culture, and warm hospitality of Sri Lanka to travelers who seek more than just a holiday — who seek transformation through travel.</p>
+                <p data-i18n="missionText2">We believe that the best travel experiences are those that connect you deeply with a place and its people. Every journey we create is designed to leave you not just with photographs, but with stories, friendships, and a profound appreciation for this island paradise.</p>
+            </div>
+            <div class="about-story-image">
+                <img src="/images/galle_fort.png" alt="Our Mission">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <div class="cta-banner">
+        <img src="/images/beach_sunset.png" alt="Beach Sunset" class="cta-bg">
+        <div class="cta-overlay"></div>
+        <div class="cta-content">
+            <h2 data-i18n="ctaTitle">Ready to Begin Your <span class="highlight">Journey?</span></h2>
+            <p data-i18n="ctaSubtitle">Let us craft a bespoke Sri Lankan adventure tailored to your dreams.</p>
+            <a href="/contact" class="cta-button" data-i18n="ctaBtn">Plan Your Trip <span class="arrow">→</span></a>
+        </div>
+    </div>

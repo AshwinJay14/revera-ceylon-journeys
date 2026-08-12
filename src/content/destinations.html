@@ -1,0 +1,289 @@
+<style>
+        .dest-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            max-width: 1280px;
+            margin: 0 auto;
+            align-items: center;
+        }
+        
+        .dest-detail-grid.reverse {
+            direction: rtl;
+        }
+        
+        .dest-detail-grid.reverse > * {
+            direction: ltr;
+        }
+        
+        .dest-detail-image {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+            height: 500px;
+        }
+        
+        .dest-detail-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1s ease;
+        }
+        
+        .dest-detail-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .dest-detail-info h3 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 400;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .dest-detail-info h3 .highlight {
+            color: var(--secondary);
+            font-style: italic;
+        }
+        
+        .dest-detail-info > p {
+            color: var(--text-medium);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 16px;
+            font-weight: 300;
+        }
+        
+        .dest-highlights-list {
+            list-style: none;
+            margin-top: 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        
+        .dest-highlights-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: var(--text-medium);
+        }
+        
+        .dest-highlights-list li::before {
+            content: '✦';
+            color: var(--secondary);
+            font-size: 0.7rem;
+        }
+        
+        .dest-detail-section {
+            padding: 100px 5%;
+        }
+        
+        .dest-detail-section:nth-child(even) {
+            background: var(--white);
+        }
+        
+        .dest-detail-section:nth-child(odd) {
+            background: var(--accent);
+        }
+        
+        .dest-cta-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--secondary);
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: var(--transition-fast);
+            border-bottom: 1px solid var(--secondary);
+            padding-bottom: 4px;
+        }
+        
+        .dest-cta-link:hover {
+            color: var(--secondary-dark);
+            border-color: var(--secondary-dark);
+        }
+        
+        @media (max-width: 900px) {
+            .dest-detail-grid,
+            .dest-detail-grid.reverse {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                direction: ltr;
+            }
+            
+            .dest-detail-image {
+                height: 350px;
+            }
+            
+            .dest-detail-info h3 {
+                font-size: 2rem;
+            }
+            
+            .dest-highlights-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<!-- Page Hero -->
+    <div class="page-hero">
+        <img src="/images/sigiriya_hero.png" alt="Sri Lanka Destinations">
+        <div class="video-overlay"></div>
+        <div class="page-hero-content">
+            <span class="section-label" style="color: var(--secondary);" data-i18n="destHeroLabel">Explore Sri Lanka</span>
+            <h1 data-i18n="destHeroTitle">Our <span class="highlight">Destinations</span></h1>
+            <p data-i18n="destHeroSubtitle">Discover the most captivating corners of the Pearl of the Indian Ocean</p>
+        </div>
+    </div>
+
+    <!-- Destination 1: Cultural Triangle -->
+    <div class="dest-detail-section">
+        <div class="dest-detail-grid reveal">
+            <div class="dest-detail-image">
+                <img src="/images/sigiriya_hero.png" alt="Sigiriya Rock Fortress">
+            </div>
+            <div class="dest-detail-info">
+                <h3 data-i18n="dest1Title">The Cultural <span class="highlight">Triangle</span></h3>
+                <p data-i18n="dest1Desc1">Home to three UNESCO World Heritage Sites, the Cultural Triangle is the beating heart of Sri Lanka's ancient civilization. Explore the awe-inspiring Sigiriya Rock Fortress, the sacred cave temples of Dambulla, and the ancient cities of Anuradhapura and Polonnaruwa.</p>
+                <p data-i18n="dest1Desc2">This region tells the story of over 2,500 years of history through incredible ruins, royal palaces, and sacred bodhi trees that have witnessed the rise and fall of kingdoms.</p>
+                <ul class="dest-highlights-list">
+                    <li data-i18n="dest1hl1">Sigiriya Rock Fortress</li>
+                    <li data-i18n="dest1hl2">Dambulla Cave Temple</li>
+                    <li data-i18n="dest1hl3">Ancient Polonnaruwa</li>
+                    <li data-i18n="dest1hl4">Sacred Anuradhapura</li>
+                    <li data-i18n="dest1hl5">Minneriya Elephant Gathering</li>
+                    <li data-i18n="dest1hl6">Kandy Lake & Gardens</li>
+                </ul>
+                <a href="/tours" class="dest-cta-link" data-i18n="destExplore">Explore Tours →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Destination 2: Tea Highlands -->
+    <div class="dest-detail-section">
+        <div class="dest-detail-grid reverse reveal">
+            <div class="dest-detail-image">
+                <img src="/images/tea_plantation.png" alt="Tea Plantations">
+            </div>
+            <div class="dest-detail-info">
+                <h3 data-i18n="dest2Title">The Tea <span class="highlight">Highlands</span></h3>
+                <p data-i18n="dest2Desc1">Escape to the cool, misty highlands where endless emerald tea plantations cascade across rolling hills. Nuwara Eliya, known as "Little England," charms with colonial-era bungalows and world-class tea estates.</p>
+                <p data-i18n="dest2Desc2">The iconic blue train from Kandy to Ella is one of the most scenic rail journeys on Earth, winding through tunnels, over bridges, and past waterfalls in a breathtaking mountain landscape.</p>
+                <ul class="dest-highlights-list">
+                    <li data-i18n="dest2hl1">Nuwara Eliya Tea Estates</li>
+                    <li data-i18n="dest2hl2">Ella's Nine Arches Bridge</li>
+                    <li data-i18n="dest2hl3">Horton Plains World's End</li>
+                    <li data-i18n="dest2hl4">Blue Train Journey</li>
+                    <li data-i18n="dest2hl5">Little Adam's Peak</li>
+                    <li data-i18n="dest2hl6">Ravana Falls</li>
+                </ul>
+                <a href="/tours" class="dest-cta-link" data-i18n="destExplore">Explore Tours →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Destination 3: Southern Coast -->
+    <div class="dest-detail-section">
+        <div class="dest-detail-grid reveal">
+            <div class="dest-detail-image">
+                <img src="/images/beach_sunset.png" alt="Southern Coast">
+            </div>
+            <div class="dest-detail-info">
+                <h3 data-i18n="dest3Title">The Southern <span class="highlight">Coast</span></h3>
+                <p data-i18n="dest3Desc1">Sri Lanka's southern coastline is a tropical paradise of golden beaches, turquoise waters, and charming coastal towns. From the UNESCO-listed Galle Fort to the whale watching capital of Mirissa, this coast offers endless adventures.</p>
+                <p data-i18n="dest3Desc2">Surf world-class waves at Weligama, watch sea turtles nest on moonlit beaches, and explore the vibrant coral reefs of Hikkaduwa — the south coast is a treasure trove of coastal wonders.</p>
+                <ul class="dest-highlights-list">
+                    <li data-i18n="dest3hl1">Galle Fort (UNESCO)</li>
+                    <li data-i18n="dest3hl2">Mirissa Whale Watching</li>
+                    <li data-i18n="dest3hl3">Weligama Surfing</li>
+                    <li data-i18n="dest3hl4">Hikkaduwa Coral Reefs</li>
+                    <li data-i18n="dest3hl5">Tangalle Beach</li>
+                    <li data-i18n="dest3hl6">Stilt Fishermen</li>
+                </ul>
+                <a href="/tours" class="dest-cta-link" data-i18n="destExplore">Explore Tours →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Destination 4: Wildlife -->
+    <div class="dest-detail-section">
+        <div class="dest-detail-grid reverse reveal">
+            <div class="dest-detail-image">
+                <img src="/images/safari_leopard.png" alt="Wildlife Safari">
+            </div>
+            <div class="dest-detail-info">
+                <h3 data-i18n="dest4Title">Wildlife <span class="highlight">Safaris</span></h3>
+                <p data-i18n="dest4Desc1">Despite its small size, Sri Lanka boasts one of the highest rates of biological endemism in the world. Yala National Park is famed for having the highest density of leopards on Earth, while Udawalawe is a haven for wild elephants.</p>
+                <p data-i18n="dest4Desc2">The ancient Sinharaja Rainforest, a UNESCO World Heritage Site, harbors incredible biodiversity including rare birds, reptiles, and butterflies found nowhere else on the planet.</p>
+                <ul class="dest-highlights-list">
+                    <li data-i18n="dest4hl1">Yala Leopard Safaris</li>
+                    <li data-i18n="dest4hl2">Udawalawe Elephants</li>
+                    <li data-i18n="dest4hl3">Sinharaja Rainforest</li>
+                    <li data-i18n="dest4hl4">Minneriya Gathering</li>
+                    <li data-i18n="dest4hl5">Bird Watching</li>
+                    <li data-i18n="dest4hl6">Marine Wildlife</li>
+                </ul>
+                <a href="/tours" class="dest-cta-link" data-i18n="destExplore">Explore Tours →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Destination 5: Kandy & Sacred City -->
+    <div class="dest-detail-section">
+        <div class="dest-detail-grid reveal">
+            <div class="dest-detail-image">
+                <img src="/images/kandy_temple.png" alt="Kandy Temple">
+            </div>
+            <div class="dest-detail-info">
+                <h3 data-i18n="dest5Title">Sacred City of <span class="highlight">Kandy</span></h3>
+                <p data-i18n="dest5Desc1">Nestled in the hills of central Sri Lanka, Kandy is the cultural capital and home to the Sacred Temple of the Tooth Relic, one of Buddhism's most revered sites. The city's beautiful lake, vibrant markets, and traditional dance performances captivate every visitor.</p>
+                <p data-i18n="dest5Desc2">The Royal Botanical Gardens at Peradeniya are among the finest in Asia, while the surrounding hills offer breathtaking views and access to spice gardens, gem mines, and Kandyan crafts villages.</p>
+                <ul class="dest-highlights-list">
+                    <li data-i18n="dest5hl1">Temple of the Tooth</li>
+                    <li data-i18n="dest5hl2">Kandy Lake</li>
+                    <li data-i18n="dest5hl3">Botanical Gardens</li>
+                    <li data-i18n="dest5hl4">Kandyan Dance</li>
+                    <li data-i18n="dest5hl5">Spice Gardens</li>
+                    <li data-i18n="dest5hl6">Gem Museum</li>
+                </ul>
+                <a href="/tours" class="dest-cta-link" data-i18n="destExplore">Explore Tours →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Destination 6: Galle Fort -->
+    <div class="dest-detail-section">
+        <div class="dest-detail-grid reverse reveal">
+            <div class="dest-detail-image">
+                <img src="/images/galle_fort.png" alt="Galle Fort">
+            </div>
+            <div class="dest-detail-info">
+                <h3 data-i18n="dest6Title">Historic <span class="highlight">Galle Fort</span></h3>
+                <p data-i18n="dest6Desc1">The UNESCO-listed Galle Fort is a stunning fusion of European architecture and South Asian traditions. Built by the Portuguese in the 16th century and fortified by the Dutch, this living fort is home to boutique hotels, art galleries, and charming cafes.</p>
+                <p data-i18n="dest6Desc2">Walk along the ancient ramparts at sunset, explore the narrow cobblestone streets lined with colonial buildings, and discover the vibrant local art scene. It's one of Sri Lanka's most romantic and photogenic destinations.</p>
+                <ul class="dest-highlights-list">
+                    <li data-i18n="dest6hl1">Dutch Fort Ramparts</li>
+                    <li data-i18n="dest6hl2">Lighthouse Walk</li>
+                    <li data-i18n="dest6hl3">Colonial Architecture</li>
+                    <li data-i18n="dest6hl4">Art Galleries</li>
+                    <li data-i18n="dest6hl5">Sunset Views</li>
+                    <li data-i18n="dest6hl6">Beach Access</li>
+                </ul>
+                <a href="/tours" class="dest-cta-link" data-i18n="destExplore">Explore Tours →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="cta-banner">
+        <img src="/images/ella_train.png" alt="Ella Train" class="cta-bg">
+        <div class="cta-overlay"></div>
+        <div class="cta-content">
+            <h2 data-i18n="ctaTitle">Ready to Begin Your <span class="highlight">Journey?</span></h2>
+            <p data-i18n="ctaSubtitle">Let us craft a bespoke Sri Lankan adventure tailored to your dreams.</p>
+            <a href="/contact" class="cta-button" data-i18n="ctaBtn">Plan Your Trip <span class="arrow">→</span></a>
+        </div>
+    </div>
