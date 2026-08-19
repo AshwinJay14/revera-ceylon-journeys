@@ -12,17 +12,6 @@ export function SiteEnhancements() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
 
-    const revealElements = document.querySelectorAll(".reveal, .reveal-left, .reveal-right");
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
-    revealElements.forEach((element) => revealObserver.observe(element));
-
     const languageButton = document.getElementById("langToggle");
     const applyLanguage = (language: Language) => {
       document.documentElement.lang = language === "jp" ? "ja" : language;
@@ -54,7 +43,6 @@ export function SiteEnhancements() {
 
     return () => {
       window.removeEventListener("scroll", onScroll);
-      revealObserver.disconnect();
       languageButton?.removeEventListener("click", changeLanguage);
       inquiryForm?.removeEventListener("submit", handleSubmit);
     };

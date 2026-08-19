@@ -25,7 +25,7 @@ export function SiteFooter() {
         <div className="footer-bottom"><p>© {new Date().getFullYear()} Revera Ceylon Journeys. All rights reserved.</p></div>
       </footer>
       <a href="https://wa.me/94112345678" className="whatsapp-float" aria-label="Chat with Revera on WhatsApp" target="_blank" rel="noreferrer">
-        <span aria-hidden="true">◉</span>
+        <span aria-hidden="true">WA</span>
       </a>
     </>
   );

@@ -88,68 +88,6 @@ a {
     border-radius: 4px;
 }
 
-/* --- Animations --- */
-@keyframes fadeInDown {
-    from { opacity: 0; transform: translateY(-40px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(40px); }
-    to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes fadeInLeft {
-    from { opacity: 0; transform: translateX(-40px); }
-    to { opacity: 1; transform: translateX(0); }
-}
-
-@keyframes fadeInRight {
-    from { opacity: 0; transform: translateX(40px); }
-    to { opacity: 1; transform: translateX(0); }
-}
-
-@keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
-
-@keyframes scaleIn {
-    from { opacity: 0; transform: scale(0.9); }
-    to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes slideLoader {
-    0% { transform: translateX(-100%); }
-    100% { transform: translateX(300%); }
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
-}
-
-@keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.5; }
-}
-
-@keyframes scrollDown {
-    0% { opacity: 1; transform: translateY(0); }
-    50% { opacity: 0.5; transform: translateY(8px); }
-    100% { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes kenBurns {
-    0% { transform: scale(1); }
-    100% { transform: scale(1.1); }
-}
-
-@keyframes shimmer {
-    0% { background-position: -200% center; }
-    100% { background-position: 200% center; }
-}
-
 /* --- Splash Screen --- */
 .splash-screen {
     position: fixed;
@@ -179,7 +117,6 @@ a {
     letter-spacing: 3px;
     font-family: var(--font-heading);
     margin-bottom: 24px;
-    animation: fadeInUp 1s ease-out;
 }
 
 .splash-logo span {
@@ -210,7 +147,6 @@ a {
     height: 100%;
     width: 40%;
     background: linear-gradient(90deg, transparent, var(--secondary), transparent);
-    animation: slideLoader 1.5s infinite ease-in-out;
 }
 
 /* --- i18n transitions --- */
@@ -448,7 +384,6 @@ a {
     height: 100%;
     object-fit: cover;
     z-index: 0;
-    animation: kenBurns 20s ease-in-out alternate infinite;
 }
 
 .video-overlay {
@@ -482,7 +417,6 @@ a {
     letter-spacing: 5px;
     color: var(--secondary);
     margin-bottom: 20px;
-    animation: fadeInDown 1s ease-out 0.3s both;
     position: relative;
     padding: 0 40px;
 }
@@ -506,7 +440,6 @@ a {
     margin-bottom: 24px;
     letter-spacing: 2px;
     text-shadow: 2px 4px 20px rgba(0, 0, 0, 0.3);
-    animation: fadeInUp 1s ease-out 0.5s both;
     line-height: 1.1;
 }
 
@@ -525,7 +458,6 @@ a {
     max-width: 550px;
     margin-left: auto;
     margin-right: auto;
-    animation: fadeInUp 1s ease-out 0.7s both;
 }
 
 .hero-scroll {
@@ -535,7 +467,6 @@ a {
     transform: translateX(-50%);
     z-index: 2;
     text-align: center;
-    animation: fadeIn 1s ease-out 1.2s both;
 }
 
 .hero-scroll span {
@@ -567,7 +498,6 @@ a {
     height: 8px;
     background: var(--secondary);
     border-radius: 2px;
-    animation: scrollDown 2s ease-in-out infinite;
 }
 
 /* ============================================
@@ -1039,7 +969,10 @@ section {
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    font-size: 1.1rem;
+    color: var(--primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
 }
 
 .about-feature .feature-text h4 {
@@ -1188,7 +1121,6 @@ section {
 
 .testimonial-item {
     display: none;
-    animation: fadeIn 0.6s ease;
 }
 
 .testimonial-item.active {
@@ -1241,8 +1173,9 @@ section {
 
 .testimonial-stars {
     color: var(--secondary);
-    font-size: 1rem;
-    letter-spacing: 4px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
     margin-bottom: 24px;
 }
 
@@ -1363,14 +1296,12 @@ section {
     font-weight: 400;
     margin-bottom: 16px;
     letter-spacing: 2px;
-    animation: fadeInUp 0.8s ease-out both;
 }
 
 .page-hero p {
     font-size: 1.1rem;
     font-weight: 300;
     opacity: 0.85;
-    animation: fadeInUp 0.8s ease-out 0.2s both;
 }
 
 /* ============================================
@@ -1494,7 +1425,10 @@ section {
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    font-size: 1.1rem;
+    color: var(--secondary-dark);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
 }
 
 .contact-details li .detail-text h4 {
@@ -1727,40 +1661,19 @@ section {
     fill: white;
 }
 
-/* ============================================
-   SCROLL REVEAL ANIMATION
-   ============================================ */
-.reveal {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
+.whatsapp-float span {
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
 }
 
-.reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-.reveal-left {
-    opacity: 0;
-    transform: translateX(-40px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
-
-.reveal-left.visible {
-    opacity: 1;
-    transform: translateX(0);
-}
-
+/* Content remains visible immediately; no scroll-triggered entrance effects. */
+.reveal,
+.reveal-left,
 .reveal-right {
-    opacity: 0;
-    transform: translateX(40px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
-
-.reveal-right.visible {
     opacity: 1;
-    transform: translateX(0);
+    transform: none;
 }
 
 /* ============================================

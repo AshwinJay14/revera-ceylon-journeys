@@ -100,6 +100,23 @@ export const translations = {
         feat4Title: "Private Transport",
         feat4Desc: "Premium vehicles with professional chauffeurs.",
 
+        // Team
+        teamLabel: "The People Behind Your Journey",
+        teamTitle: "Meet Our Team",
+        teamSubtitle: "Personal insight, thoughtful planning, and a shared belief in travel that restores and reconnects.",
+        naomiRole: "Japanese Guest Support & Itinerary Designer",
+        naomiBio1: "Ayubowan.",
+        naomiBio2: "I have the pleasure of supporting our Japanese guests and shaping their journeys as an itinerary designer at Revera Ceylon Journeys.",
+        naomiBio3: "Having studied nutrition in Japan before pursuing a career as an esthetician, I now work alongside my Sri Lankan husband - our company's Director, as well as an instructor of Qigong, meditation, and karate - coordinating wellness events and exchanges between Japan and Sri Lanka, while crafting our travel itineraries.",
+        naomiBio4: "A quiet pause, like the first sip of tea drawn slowly to one's lips. In Sri Lanka's unhurried rhythm of time, the beauty of nature lingers gently in the senses - and long after returning home, these impressions may return as a quiet source of renewal. It is this kind of journey I hope to offer each of our guests.",
+        naomiBio5: "I look forward to welcoming you.",
+        maheshRole: "Director",
+        maheshBio1: "Ayubowan.",
+        maheshBio2: "“Stillness” is one of the beliefs I value - a quality that can offer peace to the soul amid long, tiring days. At five, I began karate, a discipline of breath, focus, and balance that has shaped my life for over 40 years. I have since run my own dojo for 17 years and taught Qigong and meditation for more than two decades, guiding others towards the same harmony of mind and body I sought myself.",
+        maheshBio3: "Today, as Director of Revera Ceylon Journeys, I bring that same philosophy to travel. We believe a journey should do more than move you across a landscape - it should let you settle into it. Sri Lanka's nature holds an energy that invites real rest, not just relaxation, and that is what we design every itinerary around: space to breathe, to slow down, and to reconnect with yourself.",
+        maheshBio4: "It is my sincere wish that each guest finds a quiet sense of ease within Sri Lanka's nature and the gentle energy of this land - a true rest to carry with you, long after the journey ends.",
+        maheshBio5: "I look forward to meeting you here in Sri Lanka.",
+
         // Testimonials
         testLabel: "Testimonials",
         testTitle: "What Our Guests Say",
@@ -250,6 +267,23 @@ export const translations = {
         feat4Title: "プライベート送迎",
         feat4Desc: "プロのドライバー付きプレミアム車両。",
 
+        // Team
+        teamLabel: "旅を支える人々",
+        teamTitle: "私たちのチーム",
+        teamSubtitle: "一人ひとりに寄り添う視点と丁寧な旅づくり、そして心身を癒し、自分自身と再びつながる旅への共通の想い。",
+        naomiRole: "日本語サポート・旅のプランデザイン",
+        naomiBio1: "アーユボーワン。",
+        naomiBio2: "Revera Ceylon Journeysにて、お客様の日本語サポートと、旅のプランデザインを担当しております。",
+        naomiBio3: "日本で栄養学を学んだ後エステティシャンとして活動し、現在はスリランカ人の夫（当社ディレクター・空手・気功・瞑想講師）とともにウェルネスイベントの企画や日本-スリランカ間のコーディネートを重ねながら、旅のプランニングをしております。",
+        naomiBio4: "紅茶を片手に、ふうっとひと息つくような。スリランカならではのゆったりと流れる時間の中で、自然に包まれる体験が五感の記憶に宿り、旅から戻られた後も、その記憶がふとした瞬間に元気のスイッチになる。そんな旅を皆様にご提案できればと思っております。",
+        naomiBio5: "お会いできる日を、楽しみにしております。",
+        maheshRole: "ディレクター",
+        maheshBio1: "アーユボーワン。",
+        maheshBio2: "「静けさ」、私達の日常の中において心に安らぎをもたらしてくれる感覚であり、私が大切にしている信念のひとつです。5歳で始めた空手は、呼吸と集中、そしてバランスを大切にする道であり、40年以上にわたり私の人生そのものを形づくってきました。空手道場を17年、気功・瞑想の指導を23年以上続けながら、求める静寂と身体の調和へ、多くの方々を導いてまいりました。",
+        maheshBio3: "現在はRevera Ceylon Journeysのディレクターとしても、その哲学を旅づくりに活かしています。旅とは、ただ景色の中を通り過ぎることではなく、その土地に静かに馴染んでいく時間であるべきだと、私たちは考えています。スリランカの自然には、単なるリラックスにとどまらない、本当の休息へと導くエネルギーが宿っています。呼吸をゆるめ、歩みを緩やかにし、自分自身と向き合う――私たちがお客様の旅のひとつひとつをデザインする際、大切にしているのはまさにこの想いです。",
+        maheshBio4: "皆様お一人お一人が、スリランカの自然と、この土地に流れるやさしいエネルギーの中で心安らぐひとときを見つけ、旅を終えたあとも、その静けさの余韻を胸に抱いていただけますように。心よりそう願っております。",
+        maheshBio5: "皆様とスリランカでお会いできる日を、楽しみにしております。",
+
         // Testimonials
         testLabel: "お客様の声",
         testTitle: "ゲストの声",
@@ -377,6 +411,23 @@ export const translations = {
         feat3Desc: "Handverlesene Boutique-Hotels und Luxusvillen.",
         feat4Title: "Privater Transport",
         feat4Desc: "Premium-Fahrzeuge mit professionellen Chauffeuren.",
+
+        // Team (English biographies are retained where no German source copy was supplied)
+        teamLabel: "Die Menschen Hinter Ihrer Reise",
+        teamTitle: "Unser Team",
+        teamSubtitle: "Persönliche Einblicke, durchdachte Planung und der gemeinsame Glaube an Reisen, die erholen und verbinden.",
+        naomiRole: "Japanische Gästebetreuung & Reiseplanung",
+        naomiBio1: "Ayubowan.",
+        naomiBio2: "I have the pleasure of supporting our Japanese guests and shaping their journeys as an itinerary designer at Revera Ceylon Journeys.",
+        naomiBio3: "Having studied nutrition in Japan before pursuing a career as an esthetician, I now work alongside my Sri Lankan husband - our company's Director, as well as an instructor of Qigong, meditation, and karate - coordinating wellness events and exchanges between Japan and Sri Lanka, while crafting our travel itineraries.",
+        naomiBio4: "A quiet pause, like the first sip of tea drawn slowly to one's lips. In Sri Lanka's unhurried rhythm of time, the beauty of nature lingers gently in the senses - and long after returning home, these impressions may return as a quiet source of renewal. It is this kind of journey I hope to offer each of our guests.",
+        naomiBio5: "I look forward to welcoming you.",
+        maheshRole: "Direktor",
+        maheshBio1: "Ayubowan.",
+        maheshBio2: "“Stillness” is one of the beliefs I value - a quality that can offer peace to the soul amid long, tiring days. At five, I began karate, a discipline of breath, focus, and balance that has shaped my life for over 40 years. I have since run my own dojo for 17 years and taught Qigong and meditation for more than two decades, guiding others towards the same harmony of mind and body I sought myself.",
+        maheshBio3: "Today, as Director of Revera Ceylon Journeys, I bring that same philosophy to travel. We believe a journey should do more than move you across a landscape - it should let you settle into it. Sri Lanka's nature holds an energy that invites real rest, not just relaxation, and that is what we design every itinerary around: space to breathe, to slow down, and to reconnect with yourself.",
+        maheshBio4: "It is my sincere wish that each guest finds a quiet sense of ease within Sri Lanka's nature and the gentle energy of this land - a true rest to carry with you, long after the journey ends.",
+        maheshBio5: "I look forward to meeting you here in Sri Lanka.",
 
         // Testimonials
         testLabel: "Erfahrungsberichte",

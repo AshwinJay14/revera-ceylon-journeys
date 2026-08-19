@@ -86,7 +86,10 @@
             align-items: center;
             justify-content: center;
             margin: 0 auto 20px;
-            font-size: 1.8rem;
+            color: var(--secondary-dark);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
         }
         
         .value-card h4 {
@@ -105,64 +108,81 @@
         }
         
         .team-section {
-            background: var(--white);
+            background: var(--accent);
+            padding: 120px 5%;
         }
-        
-        .team-grid {
+
+        .team-profiles {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 40px;
-            max-width: 1000px;
-            margin: 0 auto;
+            gap: 56px;
+            max-width: 1180px;
+            margin: 56px auto 0;
         }
-        
-        .team-card {
-            text-align: center;
-        }
-        
-        .team-card-image {
-            width: 200px;
-            height: 200px;
-            border-radius: 50%;
+
+        .team-profile {
+            display: grid;
+            grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
+            background: var(--white);
+            border-radius: 14px;
             overflow: hidden;
-            margin: 0 auto 24px;
-            border: 4px solid var(--accent);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            box-shadow: 0 22px 60px rgba(10, 26, 18, 0.09);
         }
-        
-        .team-card-image img {
+
+        .team-profile.reverse {
+            grid-template-columns: minmax(0, 1.28fr) minmax(280px, 0.72fr);
+        }
+
+        .team-profile-image {
+            min-height: 100%;
+            background: var(--accent-warm);
+        }
+
+        .team-profile-image img {
             width: 100%;
             height: 100%;
+            min-height: 560px;
             object-fit: cover;
-            transition: transform 0.6s ease;
+            object-position: center top;
         }
-        
-        .team-card:hover .team-card-image img {
-            transform: scale(1.1);
+
+        .team-profile-content {
+            padding: 56px 56px 52px;
         }
-        
-        .team-card h4 {
+
+        .team-profile-name {
             font-family: var(--font-heading);
-            font-size: 1.5rem;
+            font-size: clamp(2rem, 4vw, 3rem);
             font-weight: 500;
             color: var(--primary);
             margin-bottom: 4px;
         }
-        
-        .team-card .role {
-            font-size: 0.85rem;
-            color: var(--secondary);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 12px;
-            font-weight: 500;
-        }
-        
-        .team-card p {
+
+        .team-profile-name-jp {
             color: var(--text-light);
-            font-size: 0.9rem;
-            line-height: 1.7;
+            font-size: 1rem;
+            letter-spacing: 0.12em;
+            margin-bottom: 12px;
+        }
+
+        .team-profile-role {
+            color: var(--secondary-dark);
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            margin-bottom: 28px;
+            text-transform: uppercase;
+        }
+
+        .team-profile-content p {
+            color: var(--text-medium);
+            font-size: 1rem;
             font-weight: 300;
+            line-height: 1.85;
+            margin-bottom: 18px;
+        }
+
+        .team-profile-content p:last-child {
+            margin-bottom: 0;
         }
         
         .why-us-section {
@@ -192,7 +212,10 @@
             align-items: center;
             justify-content: center;
             margin: 0 auto 20px;
-            font-size: 1.5rem;
+            color: var(--secondary);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
         }
         
         .why-us-item h4 {
@@ -226,9 +249,46 @@
                 font-size: 2rem;
             }
             
-            .team-grid {
+            .team-profile,
+            .team-profile.reverse {
                 grid-template-columns: 1fr;
-                max-width: 300px;
+            }
+
+            .team-profile.reverse .team-profile-content {
+                order: 2;
+            }
+
+            .team-profile.reverse .team-profile-image {
+                order: 1;
+            }
+
+            .team-profile-image img {
+                min-height: 0;
+                max-height: 560px;
+            }
+
+            .team-profile-content {
+                padding: 40px 32px;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .team-section {
+                padding: 88px 5%;
+            }
+
+            .team-profiles {
+                gap: 32px;
+                margin-top: 40px;
+            }
+
+            .team-profile-content {
+                padding: 32px 24px 36px;
+            }
+
+            .team-profile-content p {
+                font-size: 0.95rem;
+                line-height: 1.8;
             }
         }
     </style>
@@ -256,6 +316,47 @@
             <div class="about-story-image">
                 <img src="/images/kandy_temple.png" alt="Our Story">
             </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="team-section">
+        <span class="section-label" data-i18n="teamLabel">The People Behind Your Journey</span>
+        <h2 class="section-title" data-i18n="teamTitle">Meet Our <span class="highlight">Team</span></h2>
+        <p class="section-subtitle" data-i18n="teamSubtitle">Personal insight, thoughtful planning, and a shared belief in travel that restores and reconnects.</p>
+
+        <div class="team-profiles">
+            <article class="team-profile reveal">
+                <div class="team-profile-image">
+                    <img src="/images/naomi-shimizu.png" alt="Naomi Shimizu" loading="lazy">
+                </div>
+                <div class="team-profile-content">
+                    <h3 class="team-profile-name">Naomi Shimizu</h3>
+                    <div class="team-profile-name-jp" lang="ja">清水 尚美</div>
+                    <div class="team-profile-role" data-i18n="naomiRole">Japanese Guest Support &amp; Itinerary Designer</div>
+                    <p data-i18n="naomiBio1">Ayubowan.</p>
+                    <p data-i18n="naomiBio2">I have the pleasure of supporting our Japanese guests and shaping their journeys as an itinerary designer at Revera Ceylon Journeys.</p>
+                    <p data-i18n="naomiBio3">Having studied nutrition in Japan before pursuing a career as an esthetician, I now work alongside my Sri Lankan husband - our company's Director, as well as an instructor of Qigong, meditation, and karate - coordinating wellness events and exchanges between Japan and Sri Lanka, while crafting our travel itineraries.</p>
+                    <p data-i18n="naomiBio4">A quiet pause, like the first sip of tea drawn slowly to one's lips. In Sri Lanka's unhurried rhythm of time, the beauty of nature lingers gently in the senses - and long after returning home, these impressions may return as a quiet source of renewal. It is this kind of journey I hope to offer each of our guests.</p>
+                    <p data-i18n="naomiBio5">I look forward to welcoming you.</p>
+                </div>
+            </article>
+
+            <article class="team-profile reverse reveal">
+                <div class="team-profile-content">
+                    <h3 class="team-profile-name">Mahesh Peiris</h3>
+                    <div class="team-profile-name-jp" lang="ja">マヘーシュ ピーリス</div>
+                    <div class="team-profile-role" data-i18n="maheshRole">Director</div>
+                    <p data-i18n="maheshBio1">Ayubowan.</p>
+                    <p data-i18n="maheshBio2">“Stillness” is one of the beliefs I value - a quality that can offer peace to the soul amid long, tiring days. At five, I began karate, a discipline of breath, focus, and balance that has shaped my life for over 40 years. I have since run my own dojo for 17 years and taught Qigong and meditation for more than two decades, guiding others towards the same harmony of mind and body I sought myself.</p>
+                    <p data-i18n="maheshBio3">Today, as Director of Revera Ceylon Journeys, I bring that same philosophy to travel. We believe a journey should do more than move you across a landscape - it should let you settle into it. Sri Lanka's nature holds an energy that invites real rest, not just relaxation, and that is what we design every itinerary around: space to breathe, to slow down, and to reconnect with yourself.</p>
+                    <p data-i18n="maheshBio4">It is my sincere wish that each guest finds a quiet sense of ease within Sri Lanka's nature and the gentle energy of this land - a true rest to carry with you, long after the journey ends.</p>
+                    <p data-i18n="maheshBio5">I look forward to meeting you here in Sri Lanka.</p>
+                </div>
+                <div class="team-profile-image">
+                    <img src="/images/mahesh-peiris.png" alt="Mahesh Peiris" loading="lazy">
+                </div>
+            </article>
         </div>
     </section>
 
@@ -289,22 +390,22 @@
         
         <div class="values-grid">
             <div class="value-card reveal">
-                <div class="value-icon">🌿</div>
+                <div class="value-icon" aria-hidden="true">01</div>
                 <h4 data-i18n="val1Title">Sustainability</h4>
                 <p data-i18n="val1Desc">We are committed to eco-conscious tourism that protects Sri Lanka's natural beauty, supports local communities, and ensures future generations can enjoy these treasures.</p>
             </div>
             <div class="value-card reveal">
-                <div class="value-icon">💎</div>
+                <div class="value-icon" aria-hidden="true">02</div>
                 <h4 data-i18n="val2Title">Authenticity</h4>
                 <p data-i18n="val2Desc">We go beyond tourist trails to reveal the real Sri Lanka — its people, traditions, flavors, and hidden corners. Every experience is genuine and deeply cultural.</p>
             </div>
             <div class="value-card reveal">
-                <div class="value-icon">✨</div>
+                <div class="value-icon" aria-hidden="true">03</div>
                 <h4 data-i18n="val3Title">Excellence</h4>
                 <p data-i18n="val3Desc">From the first inquiry to the final farewell, we deliver nothing less than exceptional service. Every detail is meticulously planned to exceed expectations.</p>
             </div>
             <div class="value-card reveal">
-                <div class="value-icon">🤝</div>
+                <div class="value-icon" aria-hidden="true">04</div>
                 <h4 data-i18n="val4Title">Personal Touch</h4>
                 <p data-i18n="val4Desc">No two travelers are alike, and neither are our journeys. Every itinerary is custom-crafted to match your interests, pace, and travel style.</p>
             </div>
@@ -319,22 +420,22 @@
         
         <div class="why-us-grid">
             <div class="why-us-item reveal">
-                <div class="icon">🗣️</div>
+                <div class="icon" aria-hidden="true">01</div>
                 <h4 data-i18n="why1Title">Multilingual Guides</h4>
                 <p data-i18n="why1Desc">Our expert guides speak fluent Japanese, German, and English, ensuring seamless communication and deeper cultural connections.</p>
             </div>
             <div class="why-us-item reveal">
-                <div class="icon">🏨</div>
+                <div class="icon" aria-hidden="true">02</div>
                 <h4 data-i18n="why2Title">Hand-Picked Hotels</h4>
                 <p data-i18n="why2Desc">We personally inspect every accommodation — from boutique heritage properties to luxury beach resorts — ensuring quality at every stop.</p>
             </div>
             <div class="why-us-item reveal">
-                <div class="icon">🚐</div>
+                <div class="icon" aria-hidden="true">03</div>
                 <h4 data-i18n="why3Title">Premium Fleet</h4>
                 <p data-i18n="why3Desc">Travel in absolute comfort with our fleet of air-conditioned premium vehicles and experienced, courteous professional drivers.</p>
             </div>
             <div class="why-us-item reveal">
-                <div class="icon">📞</div>
+                <div class="icon" aria-hidden="true">04</div>
                 <h4 data-i18n="why4Title">24/7 Support</h4>
                 <p data-i18n="why4Desc">Our dedicated support team is available around the clock during your trip, ensuring peace of mind and immediate assistance whenever needed.</p>
             </div>
